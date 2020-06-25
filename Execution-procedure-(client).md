@@ -19,7 +19,6 @@ We will call the cloned repository as ***$home***<br>
 3. click the sidebar menu button in the top left corner
 4. click the "카메라 찍기" button
 5. click the camera image button
-6. click the button what you want
 6.1. If you want to choose camera to capture your photo, click the "카메라" button
 6.2. If you want to choose album to bring your photo which exists in your phone, click the "앨범" button
 7. enter the photo's name
