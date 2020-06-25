@@ -24,3 +24,6 @@ And we add a dependency code to module's build.gradle file.
         implementation 'com.github.bumptech.glide:glide:4.9.0'
         implementation "com.github.skydoves:progressview:1.0.5"
     }
+
+
+# Python Server
