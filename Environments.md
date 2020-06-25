@@ -1,0 +1,28 @@
+# Install Environment
+
+# Requirements
+
+tensorflow = 1.13.1<br>
+opencv-python = 4.1.2<br>
+PIL = 7.1.2<br>
+keras = 2.2.4<br>
+tqdm = 4.46.1<br>
+beautifulsoup4 = 4.9.1<br>
+selenium = 3.141.0<br>
+tensorboard<br>
+
+# Datasets
+Basic datasets are from [here](http://vision.stanford.edu/aditya86/ImageNetDogs/)<br>
+And Added some crawled data<br>
+There are 16 kinds of species<br>
+And 6160 pictures in total<br>
+|Dogs breed|Dog's breed|
+|--|--|
+|Beagle|Border Collie|
+|Chihuahua|Cocker Spaniel|
+|Doberman|French Bulldog|
+|Golden Retriever|Labrador Retriever|
+|Maltese|Papillon|
+|Pekinese|Pomeranian|
+|Schnauzer|Shih Tzu|
+|Poddles|Yorkshire Terrier|
