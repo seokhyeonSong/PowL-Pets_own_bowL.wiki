@@ -13,10 +13,9 @@ tensorboard<br>
 
 # Datasets
 Basic datasets are from [here](http://vision.stanford.edu/aditya86/ImageNetDogs/)<br>
-And Added some crawled data<br>
-There are 16 kinds of species<br>
-And 6160 pictures in total<br>
-|Dogs breed|Dog's breed|
+And Added some crawled data<br><br>
+There are 16 kinds of species and 6160 pictures in total<br>
+|Dog's breed|Dog's breed|
 |--|--|
 |Beagle|Border Collie|
 |Chihuahua|Cocker Spaniel|
