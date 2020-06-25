@@ -1,10 +1,9 @@
 # PowL-Pets-own-bowL
  Dept.software Gachon university<br>
 201533650 [송석현](https://github.com/seokhyeonSong)<br>
-201735878 [정주환](https://github.com/Jung-Juhwan)
+201735878 [정주환](https://github.com/Jung-Juhwan)<br>
+Graduation project - Pets_own_bowL
 
-
-Graduation project
 # Notice
 At first, we were tried to make it with raspberry pi.<br>
 But we couldn't do it for some reason.<br>
