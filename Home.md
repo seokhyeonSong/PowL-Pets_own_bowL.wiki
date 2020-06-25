@@ -1,5 +1,5 @@
 # PowL-Pets-own-bowL
- Dept.software Gachon university
+ Dept.software Gachon university<br>
 201533650 [송석현](https://github.com/seokhyeonSong)<br>
 201735878 [정주환](https://github.com/Jung-Juhwan)
 
