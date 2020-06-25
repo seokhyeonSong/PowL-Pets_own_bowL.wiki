@@ -25,5 +25,15 @@ And we add a dependency code to module's build.gradle file.
         implementation "com.github.skydoves:progressview:1.0.5"
     }
 
+Also, it uses permission to use function
+
+       <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+           package="com.powl.graduation">
+
+           <uses-permission android:name="android.permission.INTERNET" />
+           <uses-permission android:name="android.permission.CAMERA" />
+           <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+           <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+       </manifest>
 
 # Python Server
