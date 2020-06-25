@@ -1,16 +1,17 @@
 # Abstract
-### [Home](Home)	 
-### [General Outline](General Outline)
+ [Home](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/Home)	 
+ 
+ [General Outline](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/General-Outline)
 
 # Information
- [Environments](Environments)
+ [Environments](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/Environments)
 
- [Execution Procedure - client](Execution Procedure (client))	
+ [Execution Procedure - client](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/Execution-procedure-(client))	
 
- [Execution Procedure - server](Execution Procedure (server))	
+ [Execution Procedure - server](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/Execution-procedure-(server))	
 
- [library](Library)
+ [library](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/Library)
 
- [Image processing](Image processing)
+ [Image processing](https://github.com/seokhyeonSong/PowL-Pets_own_bowL/wiki/Image-processing)
 
   
