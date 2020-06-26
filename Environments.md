@@ -1,6 +1,6 @@
 # Requirements
 
-**Python
+**Python**
 ```
     tensorflow = 1.13.1<br>
     opencv-python = 4.1.2<br>
@@ -12,7 +12,7 @@
     tensorboard<br>
 ```
 
-**Android
+**Android**
 ```
 minSdkVersion: 21
 targetSdkVersioon: 29
